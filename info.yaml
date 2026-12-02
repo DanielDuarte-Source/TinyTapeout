@@ -1,8 +1,8 @@
-# Tiny Tapeout project information
+yaml_version: 6
 
 project:
   title:        "Decodificador Alfanumerico 14 Segmentos"
-  author:       "Tu Nombre"
+  author:       "Daniel Duarte Soto"
   discord:      ""
   description:  "Decodificador combinacional ASCII a display alfanumerico de 14 segmentos con seleccion de polaridad."
   language:     "Verilog"
@@ -47,6 +47,3 @@ pinout:
   uio[5]: "Segmento N"
   uio[6]: "Sin uso (0)"
   uio[7]: "Sin uso (0)"
-  
-# Do not change!
-yaml_version: 6
